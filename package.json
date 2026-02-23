@@ -1,0 +1,20 @@
+{
+  "name": "mushroom-kingdom-explorer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "nuxt": "^3.14.0",
+    "pinia": "^2.2.0",
+    "pinia-plugin-persistedstate": "^3.2.0",
+    "@pinia/nuxt": "^0.5.0"
+  },
+  "devDependencies": {
+    "vue": "^3.4.0"
+  }
+}
